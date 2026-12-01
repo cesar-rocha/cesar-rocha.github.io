@@ -8,6 +8,8 @@ header:
 
 *Articles, commentary and interviews in the media (mostly in Brazil)*
 
+**Nov. 2026: Jornal da USP**, [Ingvar Emilsson e as origens da oceanografia física no Brasil](https://jornal.usp.br/artigos/ingvar-emilsson-e-as-origens-da-oceanografia-fisica-no-brasil/)
+
 **May 2025: CNN Brasil**, [Aumento do nível do mar pode afetar cidades costeiras dizem especialistas](https://www.cnnbrasil.com.br/tecnologia/aumento-do-nivel-do-mar-pode-afetar-cidades-costeiras-dizem-especialistas/) 
 
 **Mar. 2025: Jornal CBN**, [Por que o nível do mar está subindo além do esperado e quais são as consequências e soluções?](https://www.youtube.com/live/0Gm_hX-bq10?feature=shared&t=9101) 
