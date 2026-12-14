@@ -8,6 +8,8 @@ header:
 
 *Articles, commentary and interviews in the media (mostly in Brazil)*
 
+**Dec. 2026: Portal Metrópoles**, [Cor do mar depende de luz, ondas, areia e plânctons para ser definida](https://www.metropoles.com/ciencia/cor-do-mar-depende-de-luz-ondas-areia-e-planctons-para-ser-definida)
+
 **Nov. 2026: Jornal da USP**, [Ingvar Emilsson e as origens da oceanografia física no Brasil](https://jornal.usp.br/artigos/ingvar-emilsson-e-as-origens-da-oceanografia-fisica-no-brasil/)
 
 **May 2025: CNN Brasil**, [Aumento do nível do mar pode afetar cidades costeiras dizem especialistas](https://www.cnnbrasil.com.br/tecnologia/aumento-do-nivel-do-mar-pode-afetar-cidades-costeiras-dizem-especialistas/) 
